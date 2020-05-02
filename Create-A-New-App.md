@@ -14,6 +14,14 @@ npx react-native init AwesomeProject --version X.XX.X
 ```
 npx react-native init AwesomeTSProject --template react-native-template-typescript
 ```
+> Khi tạo ứng dụng, trên macOS, có thể sẽ gặp lỗi:
+>```
+>Failed to install CocoaPods dependencies for iOS project, which is required by this template.
+>```
+> Cách fix như sau:
+>```
+>sudo xcode-select --switch /Applications/Xcode.app
+>```
 
 ## Chạy ứng dụng:
 ```
@@ -26,4 +34,8 @@ npx react-native start
 npx react-native run-ios
 ```
 
+- Nếu chạy với android:
+```
+npx react-native run-android
+```
 
